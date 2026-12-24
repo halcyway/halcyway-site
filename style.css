@@ -1,0 +1,36 @@
+:root{--blue:#2260e8;--deep:#1c3a99;--teal:#17b3a3;--ink:#0d1b3d;--mut:#55607a;--bg:#f6f9ff}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff}
+a{color:var(--blue)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;text-decoration:none;color:var(--ink)}
+.brand img{width:36px;height:36px;border-radius:9px}
+nav a{margin-left:20px;text-decoration:none;color:var(--mut);font-size:15px}
+.hero{background:linear-gradient(160deg,var(--blue),var(--deep));color:#fff;padding:72px 0 88px}
+.hero .wrap{display:flex;align-items:center;gap:48px;flex-wrap:wrap}
+.hero h1{font-size:clamp(34px,5vw,54px);line-height:1.1;margin:0 0 16px}
+.hero p{font-size:19px;opacity:.9;max-width:520px}
+.hero img{width:200px;height:200px;border-radius:44px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.btn{display:inline-block;margin-top:12px;padding:12px 22px;border-radius:12px;background:#fff;color:var(--deep);font-weight:600;text-decoration:none}
+.soon{margin-left:12px;font-size:14px;opacity:.8}
+section{padding:64px 0}
+h2{font-size:30px;margin:0 0 8px}
+.sub{color:var(--mut);margin:0 0 32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:var(--bg);border-radius:16px;padding:24px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;color:var(--mut);font-size:15px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--teal);display:inline-block;margin-right:8px}
+.alt{background:var(--bg)}
+.alt .card{background:#fff}
+footer{padding:32px 0;color:var(--mut);font-size:14px;border-top:1px solid #e5eaf5}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.doc{max-width:760px;padding-top:32px;padding-bottom:64px}
+.doc h1{font-size:38px;line-height:1.15;margin:0 0 8px}
+.doc h2{font-size:22px;margin:36px 0 8px}
+.doc h3{font-size:17px;margin:20px 0 4px}
+.doc li{margin:6px 0}
+.tbc{background:#fff1bf;border-radius:4px;padding:0 4px}
+header{flex-wrap:wrap;gap:8px}
+@media (max-width:560px){nav a{margin:0 14px 0 0}}
